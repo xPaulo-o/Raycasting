@@ -1,0 +1,4 @@
+C:\Users\Ariana\Desktop\doom-CSharp\doom\obj\Debug\net10.0\doom.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ariana\Desktop\doom-CSharp\doom\obj\Debug\net10.0\doom.AssemblyInfoInputs.cache
+C:\Users\Ariana\Desktop\doom-CSharp\doom\obj\Debug\net10.0\doom.AssemblyInfo.cs
+C:\Users\Ariana\Desktop\doom-CSharp\doom\obj\Debug\net10.0\doom.csproj.CoreCompileInputs.cache

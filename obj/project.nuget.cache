@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "iMnYLyzHRoM=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Ariana\\Desktop\\Raycasting\\doom.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Ariana\\.nuget\\packages\\microsoft.win32.systemevents\\10.0.6\\microsoft.win32.systemevents.10.0.6.nupkg.sha512",
+    "C:\\Users\\Ariana\\.nuget\\packages\\system.drawing.common\\10.0.6\\system.drawing.common.10.0.6.nupkg.sha512",
+    "C:\\Users\\Ariana\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.26\\microsoft.netcore.app.ref.8.0.26.nupkg.sha512",
+    "C:\\Users\\Ariana\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.26\\microsoft.windowsdesktop.app.ref.8.0.26.nupkg.sha512",
+    "C:\\Users\\Ariana\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.26\\microsoft.aspnetcore.app.ref.8.0.26.nupkg.sha512",
+    "C:\\Users\\Ariana\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.26\\microsoft.netcore.app.host.win-x64.8.0.26.nupkg.sha512"
+  ],
+  "logs": []
+}
